@@ -1,0 +1,51 @@
+# Trabalho GCES - ATLAS
+
+## Sprints de Desenvolvimento
+Durante a disciplina foram colocodas issues para o time desenvolver, elas foram colocadas apenas na segunda sprint de projeto, impossibilitando a contribuição do grupo antes da Sprint 3. As seguintes issues foram designadas para os seguintes membros:
+
+### Sprint 3
+
+| Issue| Responsável | PR | Status do PR | Qtd de Commits |
+| - | - | - | - | - |
+| #46 | Paulo Victor e Enzo | #68 | Aberto | 6 commits |
+| #61 | Micaella Gouveia | #67 | Aceito | 3 commits |
+| #63 | Micaella Gouveia | - | Não finalizado na Sprint | - | 
+| #72 | Micaella Gouveia | #66 | Aceito | 3 commits
+
+
+### Sprint 4
+
+| Issue| Responsável | PR | Status do PR | Qtd de Commits |
+| - | - | - | - | - |
+| #63 | Micaella Gouveia | #70 | Aberto | 2 commits |
+| #64 | Micaella Gouveia | - | Não finalizado na Sprint | - | 
+| #72 | Micaella Gouveia | #66 | Aberto | 3 commits
+
+### Sprint Clean Code
+| Issue| Responsável | PR | Status do PR | Qtd de Commits |
+| - | - | - | - | - |
+| #81 | Micaella Gouveia | #92 | Aberto | 5 commits |
+
+### Sprint Final
+| Issue| Responsável | PR | Status do PR | Qtd de Commits |
+| - | - | - | - | - |
+| #64 | Micaella Gouveia | - | Não finalizado na Sprint | 2 commits |
+
+## Balanço Geral por integrante
+Ao final da disciplina podemos ter a seguinte análise de contribuição por integrante:
+
+| Responsável | Qtd Issues | Qtd de PRs | Qtd de Commits Totais |
+| - | - | - | - |
+| Micaella Gouveia | 7 issues designadas | 6 PRs abertos | 18 commits totais |
+
+## Tomadas de Decisões e Eventuais dificuldades
+Como o projeto está em uma fase bem inicial, durante o semestre o time demorou a desenvolver por não ter issues disponíveis para a disciplina. Todas as tarefas criadas pelo mantenedor foram testes a serem feitos na aplicação, que possui apenas o front desenvolvido. Na primeira Sprint de desenvolvimento o time encontrou dificuldade para produção dos testes por diversas razões, como falta de experiência, falta de configurações específicas para os testes, problemas com as bibliotecas do projeto, entre outros.Esses problemas foram sendo contornados, possibilitando o desenvolvimento mais amplo desses testes.
+
+Em paralelo, alguns alunos tiveram iniciativas fora do que foi proposto pelo mantenedor, como a criação de um ambiente de desenvolvimento usando Docker, Guia de Contribuição, criação de um bando geográfico para os dados, criação de uma API para consumo desses dados gerados pelo banco, configurações extras necessárias para desenvolvimento de todos os outros participantes, entre outros.
+
+Uma das maiores dificuldades do grupo foi a comunicação interna, sobrecarregando alguns alunos. Além disso, pela falta de comunicação, vários alunos estavam efrentando as mesmas dificuldades que outros, mas não comunicavam o grupo, atrasado o que poderia ter sido resolvido de forma mais rápida.
+
+Foi notada também pelo mantenedor uma falta de busca para retirada de dúvidas de como e com o que contribuir por muitos integrantes do grupo.
+
+Apesar das dificuldades, o semestre mais apertado, a volta do presencial após a pandemia, muitos integrantes conseguiram entregar testes relevantes e iniciativas interessantes para o projeto.
+
