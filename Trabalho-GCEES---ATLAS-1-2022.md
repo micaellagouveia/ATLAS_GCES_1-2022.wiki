@@ -1,7 +1,7 @@
 # Trabalho GCES - ATLAS
 
 ## Sprints de Desenvolvimento
-Durante a disciplina foram colocodas issues para o time desenvolver, elas foram colocadas apenas na segunda sprint de projeto, impossibilitando a contribuição do grupo antes da Sprint 3. As seguintes issues foram designadas para os seguintes membros:
+Durante a disciplina foram colocadas issues para o time desenvolver, elas foram colocadas apenas na segunda sprint de projeto, impossibilitando a contribuição do grupo antes da Sprint 3. As seguintes issues foram designadas para os seguintes membros:
 
 ### Sprint 3
 
