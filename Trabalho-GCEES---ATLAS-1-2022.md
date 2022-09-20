@@ -7,29 +7,29 @@ Durante a disciplina foram colocodas issues para o time desenvolver, elas foram 
 
 | Issue| Responsável | PR | Status do PR | Qtd de Commits |
 | - | - | - | - | - |
-| #46 | Paulo Victor e Enzo | #68 | Aberto | 6 commits |
-| #61 | Micaella Gouveia | #67 | Aceito | 3 commits |
-| #63 | Micaella Gouveia | - | Não finalizado na Sprint | - | 
-| #72 | Micaella Gouveia | #66 | Aceito | 3 commits
+| [#46](https://github.com/gpmc-lab-ufrgs/atlas/issues/46) | Paulo Victor e Enzo | [#68](https://github.com/gpmc-lab-ufrgs/atlas/pull/68) | Aberto | 6 commits |
+| [#61](https://github.com/gpmc-lab-ufrgs/atlas/issues/61) | Micaella Gouveia | [#67](https://github.com/gpmc-lab-ufrgs/atlas/pull/67) | Aceito | 3 commits |
+| [#63](https://github.com/gpmc-lab-ufrgs/atlas/issues/63) | Micaella Gouveia | - | Não finalizado na Sprint | - | 
+| [#72](https://github.com/gpmc-lab-ufrgs/atlas/issues/72) | Micaella Gouveia | [#66](https://github.com/gpmc-lab-ufrgs/atlas/pull/66) | Aceito | 3 commits
 
 
 ### Sprint 4
 
 | Issue| Responsável | PR | Status do PR | Qtd de Commits |
 | - | - | - | - | - |
-| #63 | Micaella Gouveia | #70 | Aberto | 2 commits |
-| #64 | Micaella Gouveia | - | Não finalizado na Sprint | - | 
-| #72 | Micaella Gouveia | #66 | Aberto | 3 commits
+| [#63](https://github.com/gpmc-lab-ufrgs/atlas/issues/63) | Micaella Gouveia | [#70](https://github.com/gpmc-lab-ufrgs/atlas/pull/70) | Aberto | 2 commits |
+| [#64](https://github.com/gpmc-lab-ufrgs/atlas/issues/64) | Micaella Gouveia | - | Não finalizado na Sprint | - | 
+| [#74](https://github.com/gpmc-lab-ufrgs/atlas/issues/74) | Micaella Gouveia | [#75](https://github.com/gpmc-lab-ufrgs/atlas/pull/75) | Aberto | 3 commits
 
 ### Sprint Clean Code
 | Issue| Responsável | PR | Status do PR | Qtd de Commits |
 | - | - | - | - | - |
-| #81 | Micaella Gouveia | #92 | Aberto | 5 commits |
+| [#81](https://github.com/gpmc-lab-ufrgs/atlas/issues/81) | Micaella Gouveia | [#92](https://github.com/gpmc-lab-ufrgs/atlas/pull/92) | Aberto | 5 commits |
 
 ### Sprint Final
 | Issue| Responsável | PR | Status do PR | Qtd de Commits |
 | - | - | - | - | - |
-| #64 | Micaella Gouveia | - | Não finalizado na Sprint | 2 commits |
+| [#64](https://github.com/gpmc-lab-ufrgs/atlas/issues/64) | Micaella Gouveia | - | Não finalizado na Sprint | 2 commits |
 
 ## Balanço Geral por integrante
 Ao final da disciplina podemos ter a seguinte análise de contribuição por integrante:
