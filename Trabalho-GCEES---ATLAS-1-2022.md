@@ -10,7 +10,8 @@ Durante a disciplina foram colocadas issues para o time desenvolver, elas foram 
 | [#46](https://github.com/gpmc-lab-ufrgs/atlas/issues/46) | Paulo Victor e Enzo | [#68](https://github.com/gpmc-lab-ufrgs/atlas/pull/68) | Aberto | 6 commits |
 | [#61](https://github.com/gpmc-lab-ufrgs/atlas/issues/61) | Micaella Gouveia | [#67](https://github.com/gpmc-lab-ufrgs/atlas/pull/67) | Aceito | 3 commits |
 | [#63](https://github.com/gpmc-lab-ufrgs/atlas/issues/63) | Micaella Gouveia | - | Não finalizado na Sprint | - | 
-| [#72](https://github.com/gpmc-lab-ufrgs/atlas/issues/72) | Micaella Gouveia | [#66](https://github.com/gpmc-lab-ufrgs/atlas/pull/66) | Aceito | 3 commits
+| [#72](https://github.com/gpmc-lab-ufrgs/atlas/issues/72) | Micaella Gouveia | [#66](https://github.com/gpmc-lab-ufrgs/atlas/pull/66) | Aceito | 3 commits |
+| [#53](https://github.com/gpmc-lab-ufrgs/atlas/issues/53) | Paulo Victor | [#71](https://github.com/gpmc-lab-ufrgs/atlas/pull/71) | Em Revisão | 3 commits
 
 
 ### Sprint 4
@@ -19,12 +20,15 @@ Durante a disciplina foram colocadas issues para o time desenvolver, elas foram 
 | - | - | - | - | - |
 | [#63](https://github.com/gpmc-lab-ufrgs/atlas/issues/63) | Micaella Gouveia | [#70](https://github.com/gpmc-lab-ufrgs/atlas/pull/70) | Aberto | 2 commits |
 | [#64](https://github.com/gpmc-lab-ufrgs/atlas/issues/64) | Micaella Gouveia | - | Não finalizado na Sprint | - | 
-| [#74](https://github.com/gpmc-lab-ufrgs/atlas/issues/74) | Micaella Gouveia | [#75](https://github.com/gpmc-lab-ufrgs/atlas/pull/75) | Aberto | 3 commits
+| [#74](https://github.com/gpmc-lab-ufrgs/atlas/issues/74) | Micaella Gouveia | [#75](https://github.com/gpmc-lab-ufrgs/atlas/pull/75) | Aberto | 3 commits |
+| [#59](https://github.com/gpmc-lab-ufrgs/atlas/issues/59) | Paulo Victor | [#78](https://github.com/gpmc-lab-ufrgs/atlas/pull/78) | Em Revisão | 2 commits |
+| - | Paulo Victor | [#73](https://github.com/gpmc-lab-ufrgs/atlas/pull/73) | Em Revisão | 2 commits |
 
 ### Sprint Clean Code
 | Issue| Responsável | PR | Status do PR | Qtd de Commits |
 | - | - | - | - | - |
 | [#81](https://github.com/gpmc-lab-ufrgs/atlas/issues/81) | Micaella Gouveia | [#92](https://github.com/gpmc-lab-ufrgs/atlas/pull/92) | Aberto | 5 commits |
+| - | Paulo Victor | [#86](https://github.com/gpmc-lab-ufrgs/atlas/pull/86) | Em Revisão | 1 commits |
 
 ### Sprint Final
 | Issue| Responsável | PR | Status do PR | Qtd de Commits |
@@ -37,6 +41,7 @@ Ao final da disciplina podemos ter a seguinte análise de contribuição por int
 | Responsável | Qtd Issues | Qtd de PRs | Qtd de Commits Totais |
 | - | - | - | - |
 | Micaella Gouveia | 7 issues designadas | 6 PRs abertos | 18 commits totais |
+| Paulo Victor | 3 issues designadas | 4 PRs abertos | 8 commits totais |
 
 ## Tomadas de Decisões e Eventuais dificuldades
 Como o projeto está em uma fase bem inicial, durante o semestre o time demorou a desenvolver por não ter issues disponíveis para a disciplina. Todas as tarefas criadas pelo mantenedor foram testes a serem feitos na aplicação, que possui apenas o front desenvolvido. Na primeira Sprint de desenvolvimento o time encontrou dificuldade para produção dos testes por diversas razões, como falta de experiência, falta de configurações específicas para os testes, problemas com as bibliotecas do projeto, entre outros.Esses problemas foram sendo contornados, possibilitando o desenvolvimento mais amplo desses testes.
