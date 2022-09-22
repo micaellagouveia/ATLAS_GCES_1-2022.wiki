@@ -13,6 +13,7 @@ Durante a disciplina foram colocadas issues para o time desenvolver, elas foram 
 | [#72](https://github.com/gpmc-lab-ufrgs/atlas/issues/72) | Micaella Gouveia | [#66](https://github.com/gpmc-lab-ufrgs/atlas/pull/66) | Aceito | 3 commits |
 | [#53](https://github.com/gpmc-lab-ufrgs/atlas/issues/53) | Paulo Victor | [#71](https://github.com/gpmc-lab-ufrgs/atlas/pull/71) | Aberto | 3 commits
 | [#54](https://github.com/gpmc-lab-ufrgs/atlas/issues/54) | Thiago e Victor Samuel | [#76](https://github.com/gpmc-lab-ufrgs/atlas/pull/76) | Aberto | 9 commits |
+| [#60](https://github.com/gpmc-lab-ufrgs/atlas/issues/60) | Arthur Sena | - | Não finalizado na Sprint | - |
 | [#50](https://github.com/gpmc-lab-ufrgs/atlas/issues/50) | Daniel Barcelos e Mateus Maia | - | Não finalizado na Sprint | - |
 | [#51](https://github.com/gpmc-lab-ufrgs/atlas/issues/51) | Daniel Barcelos e Mateus Maia | - | Não finalizado na Sprint | - |
 | [#47](https://github.com/gpmc-lab-ufrgs/atlas/issues/47) | Damarcones Porto e Luis Bruno | - | Não finalizado na Sprint | 2 commits|
@@ -28,7 +29,6 @@ Durante a disciplina foram colocadas issues para o time desenvolver, elas foram 
 | [#59](https://github.com/gpmc-lab-ufrgs/atlas/issues/59) | Paulo Victor | [#78](https://github.com/gpmc-lab-ufrgs/atlas/pull/78) | Aberto | 2 commits |
 | - | Paulo Victor | [#73](https://github.com/gpmc-lab-ufrgs/atlas/pull/73) | Aberto | 2 commits |
 | [#56](https://github.com/gpmc-lab-ufrgs/atlas/issues/56) | Thiago e Victor Samuel | [#77](https://github.com/gpmc-lab-ufrgs/atlas/pull/77) | Aberto | 3 commits |
-| [#60](https://github.com/gpmc-lab-ufrgs/atlas/issues/60) | Arthur Sena | - | Não finalizado na Sprint | - |
 | [#50](https://github.com/gpmc-lab-ufrgs/atlas/issues/50) | Arthur Sena, Daniel Barcelos e Mateus Maia | - | Não finalizado na Sprint | 3 commits |
 | [#47](https://github.com/gpmc-lab-ufrgs/atlas/issues/47) | Damarcones Porto e Luis Bruno | - | Não finalizado na Sprint | 2 commits|
 
