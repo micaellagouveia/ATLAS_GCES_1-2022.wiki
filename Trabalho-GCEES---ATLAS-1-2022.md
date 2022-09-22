@@ -35,6 +35,7 @@ Durante a disciplina foram colocadas issues para o time desenvolver, elas foram 
 | - | Paulo Victor | [#86](https://github.com/gpmc-lab-ufrgs/atlas/pull/86) | Em Revisão | 1 commits |
 | [#82](https://github.com/gpmc-lab-ufrgs/atlas/issues/82) | Thiago Luiz | [#95](https://github.com/gpmc-lab-ufrgs/atlas/pull/95) | Aberto | 4 commits |
 | [#50](https://github.com/gpmc-lab-ufrgs/atlas/issues/50) | Arthur Sena, Damarcones Porto, Daniel Barcelos, Mateus Maia | [#94](https://github.com/gpmc-lab-ufrgs/atlas/pull/94) | Aberto | 9 commits |
+| [#91](https://github.com/gpmc-lab-ufrgs/atlas/issues/91) | Arthur Sena, Damarcones Porto, Thiago Luiz, Victor Samuel | - | Não finalizado na sprint | - |
 
 ### Sprint Final
 | Issue| Responsável | PR | Status do PR | Qtd de Commits |
@@ -50,8 +51,8 @@ Ao final da disciplina podemos ter a seguinte análise de contribuição por int
 | - | - | - | - |
 | Micaella Gouveia | 7 issues designadas | 6 PRs abertos | 18 commits totais |
 | Paulo Victor | 3 issues designadas | 4 PRs abertos | 8 commits totais |
-| Thiago Luiz | 3 issues designadas | 3 PRs abertos | 8 commits totais |
-| Arthur Sena | 3 issues designadas | 2 PRs abertos | 9 commits totais |
+| Thiago Luiz | 4 issues designadas | 3 PRs abertos | 8 commits totais |
+| Arthur Sena | 4 issues designadas | 2 PRs abertos | 9 commits totais |
 
 ## Tomadas de Decisões e Eventuais dificuldades
 Como o projeto está em uma fase bem inicial, durante o semestre o time demorou a desenvolver por não ter issues disponíveis para a disciplina. Todas as tarefas criadas pelo mantenedor foram testes a serem feitos na aplicação, que possui apenas o front desenvolvido. Na primeira Sprint de desenvolvimento o time encontrou dificuldade para produção dos testes por diversas razões, como falta de experiência, falta de configurações específicas para os testes, problemas com as bibliotecas do projeto, entre outros.Esses problemas foram sendo contornados, possibilitando o desenvolvimento mais amplo desses testes.
