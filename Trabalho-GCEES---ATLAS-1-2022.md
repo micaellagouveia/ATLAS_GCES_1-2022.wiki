@@ -51,6 +51,7 @@ Ao final da disciplina podemos ter a seguinte análise de contribuição por int
 | Micaella Gouveia | 7 issues designadas | 6 PRs abertos | 18 commits totais |
 | Paulo Victor | 3 issues designadas | 4 PRs abertos | 8 commits totais |
 | Thiago Luiz | 3 issues designadas | 3 PRs abertos | 8 commits totais |
+| Arthur Sena | 3 issues designadas | 2 PRs abertos | 9 commits totais |
 
 ## Tomadas de Decisões e Eventuais dificuldades
 Como o projeto está em uma fase bem inicial, durante o semestre o time demorou a desenvolver por não ter issues disponíveis para a disciplina. Todas as tarefas criadas pelo mantenedor foram testes a serem feitos na aplicação, que possui apenas o front desenvolvido. Na primeira Sprint de desenvolvimento o time encontrou dificuldade para produção dos testes por diversas razões, como falta de experiência, falta de configurações específicas para os testes, problemas com as bibliotecas do projeto, entre outros.Esses problemas foram sendo contornados, possibilitando o desenvolvimento mais amplo desses testes.
