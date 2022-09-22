@@ -36,13 +36,14 @@ Durante a disciplina foram colocadas issues para o time desenvolver, elas foram 
 | [#82](https://github.com/gpmc-lab-ufrgs/atlas/issues/82) | Thiago Luiz | [#95](https://github.com/gpmc-lab-ufrgs/atlas/pull/95) | Aberto | 4 commits |
 | [#50](https://github.com/gpmc-lab-ufrgs/atlas/issues/50) | Arthur Sena, Damarcones Porto, Daniel Barcelos, Mateus Maia | [#94](https://github.com/gpmc-lab-ufrgs/atlas/pull/94) | Aberto | 9 commits |
 | [#91](https://github.com/gpmc-lab-ufrgs/atlas/issues/91) | Arthur Sena, Damarcones Porto, Thiago Luiz, Victor Samuel | - | Não finalizado na sprint | - |
+| [#88](https://github.com/gpmc-lab-ufrgs/atlas/issues/88) | Victor Samuel |  [#89](https://github.com/gpmc-lab-ufrgs/atlas/pull/89) | Em revisão | 1 commit |
 
 ### Sprint Final
 | Issue| Responsável | PR | Status do PR | Qtd de Commits |
 | - | - | - | - | - |
 | [#64](https://github.com/gpmc-lab-ufrgs/atlas/issues/64) | Micaella Gouveia | - | Não finalizado na Sprint | 2 commits |
 | [#51](https://github.com/gpmc-lab-ufrgs/atlas/issues/51) | Arthur Sena e Daniel Barcelos | [#96](https://github.com/gpmc-lab-ufrgs/atlas/pull/96) | Aberto | 4 commits |
-
+| [#91](https://github.com/gpmc-lab-ufrgs/atlas/issues/91) | Arthur Sena, Damarcones Porto, Thiago Luiz, Victor Samuel | - | Não finalizado na sprint | - |
 
 ## Balanço Geral por integrante
 Ao final da disciplina podemos ter a seguinte análise de contribuição por integrante:
@@ -53,6 +54,8 @@ Ao final da disciplina podemos ter a seguinte análise de contribuição por int
 | Paulo Victor | 3 issues designadas | 4 PRs abertos | 8 commits totais |
 | Thiago Luiz | 4 issues designadas | 3 PRs abertos | 8 commits totais |
 | Arthur Sena | 4 issues designadas | 2 PRs abertos | 9 commits totais |
+| Victor Samuel | 5 issues designadas | 4 PRs abertos | 17 commits totais |
+
 
 ## Tomadas de Decisões e Eventuais dificuldades
 Como o projeto está em uma fase bem inicial, durante o semestre o time demorou a desenvolver por não ter issues disponíveis para a disciplina. Todas as tarefas criadas pelo mantenedor foram testes a serem feitos na aplicação, que possui apenas o front desenvolvido. Na primeira Sprint de desenvolvimento o time encontrou dificuldade para produção dos testes por diversas razões, como falta de experiência, falta de configurações específicas para os testes, problemas com as bibliotecas do projeto, entre outros.Esses problemas foram sendo contornados, possibilitando o desenvolvimento mais amplo desses testes.
