@@ -61,7 +61,7 @@ Ao final da disciplina podemos ter a seguinte análise de contribuição por int
 | Paulo Victor | 3 issues designadas | 4 PRs abertos | 8 commits totais |
 | Thiago Luiz | 4 issues designadas | 3 PRs abertos | 8 commits totais |
 | Arthur Sena | 4 issues designadas | 2 PRs abertos | 9 commits totais |
-| Victor Samuel | 5 issues designadas | 4 PRs abertos | 17 commits totais |
+| Victor Samuel | 5 issues designadas | 4 PRs abertos | 17 commits totais + 11 commits no rep da api|
 | Daniel Barcelos | 3 issues designadas | 3 PRs abertos | 11 commits totais |
 | Damarcones Porto | 4 issues designadas | 1 PRs abertos | 8 commits totais |
 | Mateus Maia | 3 issues designadas | 2 PRs abertos | 6 commits totais|
