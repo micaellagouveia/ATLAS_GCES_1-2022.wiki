@@ -63,7 +63,7 @@ Ao final da disciplina podemos ter a seguinte análise de contribuição por int
 | Victor Samuel | 5 issues designadas | 4 PRs abertos | 17 commits totais |
 | Daniel Barcelos | 3 issues designadas | 3 PRs abertos | 11 commits totais |
 | Damarcones Porto | 4 issues designadas | 1 PRs abertos | 6 commits totais |
-| Mateus Maia | 3 issues designadas | 2 PRs abertos | 6 commits|
+| Mateus Maia | 3 issues designadas | 2 PRs abertos | 6 commits totais|
 
 
 ## Tomadas de Decisões e Eventuais dificuldades
