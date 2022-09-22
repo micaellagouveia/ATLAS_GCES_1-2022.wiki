@@ -25,6 +25,8 @@ Durante a disciplina foram colocadas issues para o time desenvolver, elas foram 
 | - | Paulo Victor | [#73](https://github.com/gpmc-lab-ufrgs/atlas/pull/73) | Em Revisão | 2 commits |
 | [#63](https://github.com/gpmc-lab-ufrgs/atlas/issues/63) | Micaella Gouveia | [#70](https://github.com/gpmc-lab-ufrgs/atlas/pull/70) | Aberto | 2 commits |
 | [#56](https://github.com/gpmc-lab-ufrgs/atlas/issues/56) | Thiago e Victor Samuel | [#77](https://github.com/gpmc-lab-ufrgs/atlas/pull/77) | Aberto | 3 commits |
+| [#60](https://github.com/gpmc-lab-ufrgs/atlas/issues/60) | Arthur Sena | - | Não finalizado na Sprint | - |
+| [#50](https://github.com/gpmc-lab-ufrgs/atlas/issues/50) | Arthur Sena, Daniel Barcelos e Mateus Maia | - | Não finalizado na Sprint | - |
 
 ### Sprint Clean Code
 | Issue| Responsável | PR | Status do PR | Qtd de Commits |
@@ -32,11 +34,14 @@ Durante a disciplina foram colocadas issues para o time desenvolver, elas foram 
 | [#81](https://github.com/gpmc-lab-ufrgs/atlas/issues/81) | Micaella Gouveia | [#92](https://github.com/gpmc-lab-ufrgs/atlas/pull/92) | Aberto | 5 commits |
 | - | Paulo Victor | [#86](https://github.com/gpmc-lab-ufrgs/atlas/pull/86) | Em Revisão | 1 commits |
 | [#82](https://github.com/gpmc-lab-ufrgs/atlas/issues/82) | Thiago Luiz | [#95](https://github.com/gpmc-lab-ufrgs/atlas/pull/95) | Aberto | 4 commits |
+| [#50](https://github.com/gpmc-lab-ufrgs/atlas/issues/50) | Arthur Sena, Damarcones Porto, Daniel Barcelos, Mateus Maia | [#94](https://github.com/gpmc-lab-ufrgs/atlas/pull/94) | Aberto | 9 commits |
 
 ### Sprint Final
 | Issue| Responsável | PR | Status do PR | Qtd de Commits |
 | - | - | - | - | - |
 | [#64](https://github.com/gpmc-lab-ufrgs/atlas/issues/64) | Micaella Gouveia | - | Não finalizado na Sprint | 2 commits |
+| [#51](https://github.com/gpmc-lab-ufrgs/atlas/issues/51) | Arthur Sena e Daniel Barcelos | [#96](https://github.com/gpmc-lab-ufrgs/atlas/pull/96) | Aberto | 4 commits |
+
 
 ## Balanço Geral por integrante
 Ao final da disciplina podemos ter a seguinte análise de contribuição por integrante:
