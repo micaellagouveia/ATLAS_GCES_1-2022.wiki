@@ -15,6 +15,8 @@ Durante a disciplina foram colocadas issues para o time desenvolver, elas foram 
 | [#54](https://github.com/gpmc-lab-ufrgs/atlas/issues/54) | Thiago e Victor Samuel | [#76](https://github.com/gpmc-lab-ufrgs/atlas/pull/76) | Aberto | 9 commits |
 | [#50](https://github.com/gpmc-lab-ufrgs/atlas/issues/50) | Daniel Barcelos e Mateus Maia | - | Não finalizado na Sprint | - |
 | [#51](https://github.com/gpmc-lab-ufrgs/atlas/issues/51) | Daniel Barcelos e Mateus Maia | - | Não finalizado na Sprint | - |
+| [#47](https://github.com/gpmc-lab-ufrgs/atlas/issues/47) | Damarcones Porto e Luis Bruno | - | Não finalizado na Sprint | 2 commits|
+| [#49](https://github.com/gpmc-lab-ufrgs/atlas/issues/49) | Damarcones Porto e Luis Bruno | - | Não finalizado na Sprint | - |
 
 ### Sprint 4
 
@@ -28,6 +30,7 @@ Durante a disciplina foram colocadas issues para o time desenvolver, elas foram 
 | [#56](https://github.com/gpmc-lab-ufrgs/atlas/issues/56) | Thiago e Victor Samuel | [#77](https://github.com/gpmc-lab-ufrgs/atlas/pull/77) | Aberto | 3 commits |
 | [#60](https://github.com/gpmc-lab-ufrgs/atlas/issues/60) | Arthur Sena | - | Não finalizado na Sprint | - |
 | [#50](https://github.com/gpmc-lab-ufrgs/atlas/issues/50) | Arthur Sena, Daniel Barcelos e Mateus Maia | - | Não finalizado na Sprint | 3 commits |
+| [#47](https://github.com/gpmc-lab-ufrgs/atlas/issues/47) | Damarcones Porto e Luis Bruno | - | Não finalizado na Sprint | 2 commits|
 
 ### Sprint Clean Code
 | Issue| Responsável | PR | Status do PR | Qtd de Commits |
@@ -58,6 +61,7 @@ Ao final da disciplina podemos ter a seguinte análise de contribuição por int
 | Arthur Sena | 4 issues designadas | 2 PRs abertos | 9 commits totais |
 | Victor Samuel | 5 issues designadas | 4 PRs abertos | 17 commits totais |
 | Daniel Barcelos | 3 issues designadas | 3 PRs abertos | 11 commits totais |
+| Damarcones Porto | 4 issues designadas | 1 PRs abertos | 6 commits totais |
 
 
 ## Tomadas de Decisões e Eventuais dificuldades
