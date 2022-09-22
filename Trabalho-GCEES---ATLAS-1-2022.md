@@ -50,7 +50,7 @@ Durante a disciplina foram colocadas issues para o time desenvolver, elas foram 
 | [#51](https://github.com/gpmc-lab-ufrgs/atlas/issues/51) | Arthur Sena e Daniel Barcelos | [#96](https://github.com/gpmc-lab-ufrgs/atlas/pull/96) | Aberto | 4 commits |
 | [#91](https://github.com/gpmc-lab-ufrgs/atlas/issues/91) | Arthur Sena, Damarcones Porto, Thiago Luiz, Victor Samuel | - | Não finalizado na sprint | - |
 | [#90](https://github.com/gpmc-lab-ufrgs/atlas/issues/90) | Mateus Maia | [#98](https://github.com/gpmc-lab-ufrgs/atlas/pull/98) | Aberto| 2 commits |
-| [#91](https://github.com/gpmc-lab-ufrgs/atlas/issues/91) | Vitor Samuel | - | Encontra-se nesse [repositório](https://github.com/victordsantoss/ATLAS-api) | 12 commits |
+| [#91](https://github.com/gpmc-lab-ufrgs/atlas/issues/91) | Vitor Samuel e Damarcones Porto | - | Encontra-se nesse [repositório](https://github.com/victordsantoss/ATLAS-api) | 12 commits |
 
 ## Balanço Geral por integrante
 Ao final da disciplina podemos ter a seguinte análise de contribuição por integrante:
