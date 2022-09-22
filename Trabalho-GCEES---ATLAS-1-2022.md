@@ -49,6 +49,7 @@ Durante a disciplina foram colocadas issues para o time desenvolver, elas foram 
 | [#64](https://github.com/gpmc-lab-ufrgs/atlas/issues/64) | Micaella Gouveia | - | Não finalizado na Sprint | 2 commits |
 | [#51](https://github.com/gpmc-lab-ufrgs/atlas/issues/51) | Arthur Sena e Daniel Barcelos | [#96](https://github.com/gpmc-lab-ufrgs/atlas/pull/96) | Aberto | 4 commits |
 | [#91](https://github.com/gpmc-lab-ufrgs/atlas/issues/91) | Arthur Sena, Damarcones Porto, Thiago Luiz, Victor Samuel | - | Não finalizado na sprint | - |
+| [#90](https://github.com/gpmc-lab-ufrgs/atlas/issues/90) | Mateus Maia | [#98](https://github.com/gpmc-lab-ufrgs/atlas/pull/98) | Aberto| 2 commits |
 
 ## Balanço Geral por integrante
 Ao final da disciplina podemos ter a seguinte análise de contribuição por integrante:
@@ -62,6 +63,7 @@ Ao final da disciplina podemos ter a seguinte análise de contribuição por int
 | Victor Samuel | 5 issues designadas | 4 PRs abertos | 17 commits totais |
 | Daniel Barcelos | 3 issues designadas | 3 PRs abertos | 11 commits totais |
 | Damarcones Porto | 4 issues designadas | 1 PRs abertos | 6 commits totais |
+| Mateus Maia | 3 issues designadas | 2 PRs abertos | 6 commits|
 
 
 ## Tomadas de Decisões e Eventuais dificuldades
